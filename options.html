@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Website Timer Enforcer - Settings</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Website Timer Enforcer</h1>
+      <p class="intro">Configure the sites where timer lock should be enforced.</p>
+
+      <label for="patterns">URL Patterns (one per line)</label>
+      <textarea id="patterns" rows="10" placeholder="https://example.com/*&#10;regex:^https://(www\\.)?youtube\\.com/.*$"></textarea>
+      <p class="hint">Use plain wildcard patterns (with <code>*</code>) or prefix regex rules with <code>regex:</code>.</p>
+
+      <label for="defaultDuration">Default Duration (minutes)</label>
+      <input id="defaultDuration" type="number" min="1" step="1" />
+
+      <label for="timeoutMessage">Timeout Message</label>
+      <input id="timeoutMessage" type="text" maxlength="200" />
+
+      <button id="saveBtn">Save Settings</button>
+      <p id="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>
