@@ -1,4 +1,4 @@
-# Website Timer Extension (Firefox first)
+# Website Timer Extension
 
 This repository is structured with shared code at the root and browser-specific files in subfolders.
 
@@ -37,7 +37,7 @@ This repository is structured with shared code at the root and browser-specific 
 
 ## Main files
 
-- `firefox/manifest.json` - Firefox extension manifest (MV3).
+- `firefox/manifest.json` - Firefox extension manifest (MV2-compatible for broader Firefox support).
 - `background.js` - Rule matching, session/timer state, and redirect logic.
 - `contentScript.js` + `contentStyles.css` - Mandatory overlay UI injected into pages.
 - `options.html` + `options.js` + `options.css` - Extension configuration UI.

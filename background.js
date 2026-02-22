@@ -156,6 +156,13 @@ browser.runtime.onInstalled.addListener(async () => {
   }
 });
 
+const toolbarAction = browser.browserAction || browser.action;
+if (toolbarAction?.onClicked) {
+  toolbarAction.onClicked.addListener(() => {
+    browser.runtime.openOptionsPage();
+  });
+}
+
 browser.runtime.onMessage.addListener(async (message, sender) => {
   if (!sender.tab || typeof sender.tab.id !== "number") {
     return null;
